@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-label="Shield emblem logo">
+  <defs>
+    <linearGradient id="g4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#0b3b38"/>
+    </linearGradient>
+  </defs>
+  <path d="M160 16l118 42v86c0 78-50 132-118 160C92 276 42 222 42 144V58l118-42z" fill="url(#g4)"/>
+  <path d="M160 34l102 36v74c0 70-45 118-102 143-57-25-102-73-102-143V70l102-36z" fill="none" stroke="#ccfbf1" stroke-width="4"/>
+  <text x="160" y="178" text-anchor="middle" font-size="116" font-weight="700" font-family="Georgia, serif" fill="#f8fafc">NA</text>
+</svg>

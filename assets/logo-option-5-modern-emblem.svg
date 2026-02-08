@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-label="Modern emblem logo">
+  <rect x="18" y="18" width="284" height="284" rx="52" fill="#ecfdf5"/>
+  <path d="M52 220V94h28l80 86V94h34v126h-28l-80-86v86H52z" fill="#115e59"/>
+  <path d="M220 220l-13-30h-44l-13 30h-27l54-126h16l54 126h-27zm-48-51h27l-13-33-14 33z" fill="#0f766e"/>
+  <rect x="36" y="36" width="248" height="248" rx="40" fill="none" stroke="#99f6e4" stroke-width="4"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-label="Classic monogram logo">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#134e4a"/>
+    </linearGradient>
+  </defs>
+  <rect x="18" y="18" width="284" height="284" rx="34" fill="url(#g1)"/>
+  <rect x="30" y="30" width="260" height="260" rx="24" fill="none" stroke="#d1fae5" stroke-width="3"/>
+  <text x="160" y="200" text-anchor="middle" font-size="138" font-weight="700" font-family="Georgia, 'Times New Roman', serif" fill="#f8fafc">NA</text>
+</svg>
